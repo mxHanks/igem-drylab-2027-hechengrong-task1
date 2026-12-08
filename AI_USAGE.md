@@ -290,6 +290,22 @@
 - **Files involved**: `AI_USAGE.md` only (figure and script inspected, not modified).
 - **Note**: Diagnosis and revised script provided; no project files were changed.
 
+### 2026-12-08 14:56 — Figure 3: white background, labels on top, arrows
+
+- **User request**: Asked how to make Figure 3 use a white background, put the labels on the top layer, and
+  use arrows to indicate the residue each label refers to.
+- **AI assistance**: Inspected the current `pymol/figure3.pml` and `figures/figure3.png` (white background
+  already set; labels white with blue outlines are partially occluded by the ligand/sticks and overlap).
+  Explained that PyMOL ray-traced labels are 3D-anchored and depth-tested, so there is no reliable setting to
+  force them above geometry, and PyMOL has no native arrow-annotation command. Recommended the standard
+  post-processing route (which the assessment explicitly encourages): render a clean structure with labels
+  hidden, then add text labels and arrows on top in Inkscape/Figma/Illustrator. Also gave the PyMOL-side
+  settings for a white opaque background (`bg_color white`, `set ray_opaque_background, 1`) and, as a
+  partial native alternative, `label_connector` leader lines (no arrowheads, labels still depth-tested).
+- **Files involved**: `AI_USAGE.md` only (script and figure inspected, not modified).
+- **Note**: Guidance only; no project files were changed.
+
+
 
 
 

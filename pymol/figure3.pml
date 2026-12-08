@@ -42,9 +42,8 @@ cmd.label("resi 215 and name CB", '"%s%s" % (resn, resi)')
 cmd.label("resi 216 and name CA", '"%s%s" % (resn, resi)')
 cmd.label("resi 226 and name CA", '"%s%s" % (resn, resi)')
 python end
-set label_size, 20
-set label_color, white
-set label_outline_color, blue
+set label_size, 15
+set label_color, black
 
 # ---- hydrogen bonds ----
 distance hbonds, ligand, receptor, 3.5, mode=2
@@ -60,4 +59,9 @@ bg_color white
 orient ligand
 zoom ligand, 5
 set antialias, 2
+bg_color white
+set ray_opaque_background, 1
+set ray_shadows, 0
+set two_sided_lighting, 1
+set cartoon_transparency, 0.25, receptor
 png figures/figure3.png, width=2400, height=1800, dpi=300, ray=1
